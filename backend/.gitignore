@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+Upgrade_Red_*.pdf
+Reporte_Inicial_*.pdf

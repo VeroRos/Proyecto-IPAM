@@ -1,0 +1,310 @@
+/* ==========================================
+   PALETA CORPORATIVA DE COLORES (PLUS INTERNET)
+   Azul Marino Primario: #0b1f61 (o #03144a)
+   Azul Eléctrico: #0056ff
+   Fondo Claro Institucional: #f4f6fc
+   ========================================== */
+
+:root {
+  --plus-dark-blue: #03144a;
+  --plus-electric-blue: #0056ff;
+  --plus-bg-light: #f4f6fc;
+  --text-dark: #1e293b;
+  --text-light: #ffffff;
+}
+
+/* Contenedor General con Fondo Claro */
+.ipam-container {
+  background-color: var(--plus-bg-light);
+  color: var(--text-dark);
+  padding: 2rem;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Encabezado Principal */
+.ipam-header h1 {
+  color: var(--plus-dark-blue);
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.ipam-header p {
+  color: #64748b;
+  font-size: 1rem;
+}
+
+/* Menú de Pestañas (Tabs) estilo Nav Corporativo */
+.ipam-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin: 2rem 0;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 0.25rem;
+}
+
+.tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 6px 6px 0 0;
+}
+
+.tab-btn:hover {
+  background-color: rgba(0, 86, 255, 0.05);
+  color: var(--plus-electric-blue);
+}
+
+.tab-btn.active {
+  color: var(--plus-electric-blue);
+  border-bottom: 3px solid var(--plus-electric-blue);
+  background: none;
+}
+
+/* Paneles Blancos Limpios (Tab Panel) */
+.tab-panel {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  border: 1px solid #e2e8f0;
+}
+
+/* Grilla de Métricas e Indicadores */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.metric-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.metric-icon-wrapper {
+  background-color: rgba(0, 86, 255, 0.1);
+  color: var(--plus-electric-blue);
+  padding: 0.75rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.metric-details p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #64748b;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.metric-details h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--plus-dark-blue);
+  font-weight: 700;
+}
+
+/* Formularios Corporativos (Inputs) */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem;
+  align-items: flex-end;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--plus-dark-blue);
+  text-transform: uppercase;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--plus-electric-blue);
+  box-shadow: 0 0 0 3px rgba(0, 86, 255, 0.1);
+}
+
+/* Tablas del Inventario de Red */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.ipam-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.ipam-table th {
+  background-color: var(--plus-dark-blue);
+  color: var(--text-light);
+  padding: 1rem;
+  font-weight: 600;
+}
+
+.ipam-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #edf2f7;
+  color: #334155;
+  background-color: #ffffff;
+}
+
+.ipam-table tr:hover td {
+  background-color: #f8fafc;
+}
+
+/* Bloques de Resultados y Comparación (Upgrade) */
+.results-box, .comparison-container {
+  margin-top: 2rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.comparison-col {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 1.25rem;
+}
+
+.comparison-col h4 {
+  margin: 0 0 1rem 0;
+  color: var(--plus-dark-blue);
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 0.5rem;
+}
+
+.comp-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.9rem;
+}
+
+/* Sistema de Botones de Acción PLUS */
+.btn-group {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Botón Azul Eléctrico (Evaluar / Calcular) */
+.btn-primary {
+  background-color: var(--plus-electric-blue);
+  color: var(--text-light);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #0046d5;
+}
+
+/* Botón Verde (Aceptar / Éxito) */
+.btn-success {
+  background-color: #10b981;
+  color: var(--text-light);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-success:hover {
+  background-color: #059669;
+}
+
+/* Botón Rojo (Eliminar / Cancelar) */
+.btn-error {
+  background-color: #ef4444;
+  color: var(--text-light);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-error:hover {
+  background-color: #dc2626;
+}
+
+.btn-secondary {
+  background-color: #e2e8f0;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Notificaciones en Pantalla */
+.status-msg {
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.status-msg.success {
+  background-color: #dcfce7;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+.status-msg.error {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fca5a5;
+}
